@@ -4,6 +4,7 @@ import { Icon } from "@iconify/react";
 import { Pagination } from "@heroui/react";
 import { useGetAllProductsQuery } from "../../services/productApi";
 
+
 export default function ProductTableComponent() {
   // const {data:products} = useGetAllProductsQuery([]);
   const [page, setPage] = useState(1);
