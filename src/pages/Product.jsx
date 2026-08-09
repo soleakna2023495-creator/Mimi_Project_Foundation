@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router";
 import DetailProductComponent from "../components/Ptoducts/DetailProductComponent";
-import { useGetProductByUuidQuery } from "../services/productAPI";
+import { useGetProductByUuidQuery } from "../services/productApi";
 import RTKProductComponent from "../components/Ptoducts/RTKProductComponent";
 
 // export default function Product() {

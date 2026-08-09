@@ -2,7 +2,7 @@
 // import React from 'react'
 
 import { useParams, useSearchParams } from "react-router";
-import { useAddNewProductMutation, useDeleteProductByUuidMutation, useUpdateProductByUuidMutation } from "../../services/productAPI"
+import { useAddNewProductMutation, useDeleteProductByUuidMutation, useUpdateProductByUuidMutation } from "../../services/productApi"
 
 
 export default function RTKProductComponent() {

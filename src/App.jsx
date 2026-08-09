@@ -12,7 +12,7 @@ import ProductComponent from './components/Ptoducts/ProductComponent';
 // import { DotLottieReact } from "@lottiefiles/dotlottie-react";
 // import LoadingComponent from "./components/LoadingComponent";
 import { Link } from 'react-router';
-import { useGetAllProductsQuery } from './services/productAPI';
+import { useGetAllProductsQuery } from './services/productApi';
 
 // import  UseEffect from './components/UseEffect'
 

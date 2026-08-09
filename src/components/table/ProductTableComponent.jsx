@@ -1,14 +1,14 @@
 import { Avatar, Button, Checkbox, Chip, Table } from "@heroui/react";
 import React, { useEffect, useState } from "react";
 import { Icon } from "@iconify/react";
-import { useGetAllProductsQuery } from "../../services/productApi";
 import { Pagination } from "@heroui/react";
+import { useGetAllProductsQuery } from "../../services/productApi";
 
 export default function ProductTableComponent() {
   // const {data:products} = useGetAllProductsQuery([]);
   const [page, setPage] = useState(1);
   console.log(`===> page: `, page);
-  const { data: products } = useGetAllProductsQuery({
+  const { data: products } = useGetAllProductsQuerysQuery({
     page: page,
   });
   console.log(`===> fetch product`, products?.content);
