@@ -8,7 +8,7 @@ export default function ProductTableComponent() {
   // const {data:products} = useGetAllProductsQuery([]);
   const [page, setPage] = useState(1);
   console.log(`===> page: `, page);
-  const { data: products } = useGetAllProductsQuerysQuery({
+  const { data: products } = useGetAllProductsQuery({
     page: page,
   });
   console.log(`===> fetch product`, products?.content);
